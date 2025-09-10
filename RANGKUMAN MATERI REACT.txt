@@ -1,0 +1,59 @@
+1.#PENGERTIAN REACT;
+
+>react adalah library javascript yang digunakan untuk membangun 'user interface' (UI)
+terutama untuk aplikasi web berbasis komponen.
+>dibuat oleh facebook(meta)dan bersifat open-source
+>menggunakan VIRTUAL DOM agar update tampilan lebih cepat dan efisien.
+>bersifat COMPONENT-BASED ->aplikasi di bangun dari potongan kecil yang bisa digunakan ulang.
+>banyak di gunakan untuk membuat aplikasi single page application. 
+
+
+2.#CARA MENGINSTAL REACT;
+
+1.menggunakan create react app(CRA)
+  -pastikan udah terpasang node.js dan npm si komputer.
+  -membuat projek baru. 
+  -masuk ke folder project.
+  -jalankan react.
+2.menggunakan vite(lebih ringan dan cepat)
+  -jalankan perintah.
+  -pilih framework->react.
+  -masuk folder project.
+  -install dependencies.
+  -jalankan.
+
+3.konsep utama;
+  >JSX ->sintaks mirip HTML di dalam javascript.
+  >PROPS->untuk mengirim data antar komponen.
+  >STATE->untuk menyimpan data dinamis di komponen.
+  >HOOKS->(misalnya usetate useEffect)->untuk mengelola state dan efek samping.
+
+3.#INSTALASI REACT BOOTSTRAP;
+
+  1.buat project react.(bisa pakai vite lebih ringan atau create react app(CRA).
+  2.install bootstrap.
+a).via npm(direkomendasikan)
+lalu import di src/main.jsx(atau src/index.js)
+b).via cdn(langsung indek.html)
+tambahkan link bootstrap di <head>file index.html
+
+
+   2.gunakan komponen bootstrap di react.
+    export default function app(){
+    return(
+      <div classname="container
+    text-center mt-5">
+      <h1 classname="text-primary">hello
+    react+ bootstrap</h1>
+      <button clasname="btn
+    btn-succes">klik saya </button>
+      </div>
+     );
+   }
+
+ CATATAN;
+ >JIKA INGIN komponen siap pakai yang lebih rapi,bisa pakai react-bootsrap;
+  npm install react-bootstrap bootstrap 
+ lalu import komponen langsung dari react-bootstrap.
+
+                                                       TERIMAKASIH JANGAN LUPA BELAJAR YAAA!!SEMANGAT 

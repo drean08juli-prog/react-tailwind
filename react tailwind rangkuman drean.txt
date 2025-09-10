@@ -1,0 +1,104 @@
+ REACT TAILWIND;
+
+>react tailwind adalah kombinasi teknologi untuk membangun aplikasi web yang modern dan responsif.
+
+ React:
+
+>Library JavaScript untuk membangun User Interface (UI) berbasis komponen.
+
+Tailwind CSS:
+
+>Framework CSS utility-first yang menyediakan class siap pakai untuk membuat UI tanpa harus menulis CSS secara manual.
+
+> Gabungan React + Tailwind memungkinkan kita membangun UI interaktif (React) dan styling cepat DAN konsisten (Tailwind).
+
+ React:
+
+>Library JavaScript untuk membangun User Interface (UI) berbasis komponen.
+
+ Tailwind CSS:
+
+>Framework CSS utility-first yang menyediakan class siap pakai untuk membuat UI tanpa harus menulis CSS secara manual.
+
+> Gabungan React + Tailwind memungkinkan kita membangun UI interaktif (React) dan styling cepat DAN konsisten (Tailwind).
+
+TUTORIAL MEMASANG TAILWIND
+1.PERSIAPAN: Install React (dengan Vite)
+2.INSTALL TAILWIND CSS
+3.KONFIGURASI TAILWIND
+4.ATUR FILE CSS
+5.IMPORT CSS DI main.jsx
+6.JALANKAN PROJECT
+7.UJI COBA: Edit App.jsx
+8.PENUTUP
+
+KESIMPULAN REACT TAILWIND;
+
+>jadi react tailwind kesimpulannya adalah 
+
+>Library JavaScript untuk membangun UI berbasis komponen.
+
+>Menyediakan pendekatan deklaratif dan efisien dalam membangun antarmuka interaktif.
+
+>Cocok untuk SPA (Single Page Application) modern.
+
+ Tailwind CSS:
+REACT TAILWIND;
+
+>react tailwind adalah kombinasi teknologi untuk membangun aplikasi web yang modern dan responsif.
+
+ React:
+
+>Library JavaScript untuk membangun User Interface (UI) berbasis komponen.
+
+Tailwind CSS:
+
+>Framework CSS utility-first yang menyediakan class siap pakai untuk membuat UI tanpa harus menulis CSS secara manual.
+
+> Gabungan React + Tailwind memungkinkan kita membangun UI interaktif (React) dan styling cepat DAN konsisten (Tailwind).
+
+ React:
+
+>Library JavaScript untuk membangun User Interface (UI) berbasis komponen.
+
+ Tailwind CSS:
+
+>Framework CSS utility-first yang menyediakan class siap pakai untuk membuat UI tanpa harus menulis CSS secara manual.
+
+> Gabungan React + Tailwind memungkinkan kita membangun UI interaktif (React) dan styling cepat DAN konsisten (Tailwind).
+
+TUTORIAL MEMASANG TAILWIND
+1.PERSIAPAN: Install React (dengan Vite)
+2.INSTALL TAILWIND CSS
+3.KONFIGURASI TAILWIND
+4.ATUR FILE CSS
+5.IMPORT CSS DI main.jsx
+6.JALANKAN PROJECT
+7.UJI COBA: Edit App.jsx
+8.PENUTUP
+
+KESIMPULAN REACT TAILWIND;
+
+>jadi react tailwind kesimpulannya adalah 
+
+>Library JavaScript untuk membangun UI berbasis komponen.
+
+>Menyediakan pendekatan deklaratif dan efisien dalam membangun antarmuka interaktif.
+
+>Cocok untuk SPA (Single Page Application) modern.
+
+ Tailwind CSS:
+
+>Framework utility-first untuk CSS.
+
+>Sangat fleksibel, cepat, dan responsif (mobile-first).
+
+
+
+
+>Framework utility-first untuk CSS.
+
+>Sangat fleksibel, cepat, dan responsif (mobile-first).
+
+
+
